@@ -7,17 +7,17 @@ Process automation in Oracle Integration Cloud, OIC, enables analysts and IT dev
 
 For the Design-Time Environment:
 ================================
-It is User-friendly UI for designing process, rules, forms, data, and metrics
-It Includes QuickStart Apps to quickly create custom business applications
-It provides test environments for refining and testing processes
-And it allows process applications (metadata and data) from cloud to on-premises
+It is User-friendly UI for designing process, rules, forms, data, and metrics.
+It Includes QuickStart Apps to quickly create custom business applications.
+It provides test environments for refining and testing processes.
+And it allows process applications (metadata and data) from cloud to on-premises.
 
 For The Runtime Environment:
 ============================
-It Makes it easy for you to view, complete, reassign, and delegate tasks
-It Lets you stay organized with filters
-It Lets you share documents and collaborate with others on your team
-It Provides tools to track process flows, view detailed audit trails, troubleshoot, and fix processes
+It Makes it easy for you to view, complete, reassign, and delegate tasks.
+It Lets you stay organized with filters.
+It Lets you share documents and collaborate with others on your team.
+It Provides tools to track process flows, view detailed audit trails, troubleshoot, and fix processes.
 
 The design-time environment is also called Composer, and the runtime environment is also called the Workspace.
 
@@ -60,6 +60,5 @@ Next is integrations. They define how business process connects to other process
 
 Next is indicators. Business indicators enable you to capture and display metrics specific to your process. You can select data objects as business indicators to capture business metrics, and then display process metrics in custom dashboards.
 
-In this lesson, you have learned about process in Oracle Integration Cloud, OIC, and various process roles available. You've learned about the significance of My Task page for end users, the options available to create the process application from scratch using sample and QuickStart apps, and, finally, the components of a process application.
+In this demo, you have learned about process in Oracle Integration Cloud, OIC, and various process roles available. You've learned about the significance of My Task page for end users, the options available to create the process application from scratch using sample and QuickStart apps, and, finally, the components of a process application.
 
-There is no practice associated with this lesson. Thank you for watching.
