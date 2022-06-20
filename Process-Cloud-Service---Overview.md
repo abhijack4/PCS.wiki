@@ -20,9 +20,9 @@ It Lets you share documents and collaborate with others on your team
 It Provides tools to track process flows, view detailed audit trails, troubleshoot, and fix processes
 
 The design-time environment is also called Composer, and the runtime environment is also called the Workspace.
-==========================
 
-===========================
+Use Cases:
+===========
 
 Common business process automations that can be implemented with Oracle Integration include employee onboarding, audited cash, account payable, travel approval etc.
 
