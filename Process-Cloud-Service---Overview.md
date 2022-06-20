@@ -5,6 +5,23 @@ Oracle process cloud service is a cloud-based software development platform as s
 
 Process automation in Oracle Integration Cloud, OIC, enables analysts and IT developers to quickly digitize, automate, and optimize end-to-end business processes. It reduces time for decision-making with human in-the-loop approvers and exception handling.
 
+For the Design-Time Environment:
+===========================
+It is User-friendly UI for designing process, rules, forms, data, and metrics
+It Includes QuickStart Apps to quickly create custom business applications
+It provides test environments for refining and testing processes
+And it allows process applications (metadata and data) from cloud to on-premises
+
+For The Runtime Environment:
+===========================
+It Makes it easy for you to view, complete, reassign, and delegate tasks
+It Lets you stay organized with filters
+It Lets you share documents and collaborate with others on your team
+It Provides tools to track process flows, view detailed audit trails, troubleshoot, and fix processes
+
+The design-time environment is also called Composer, and the runtime environment is also called the Workspace.
+ 
+
 Common business process automations that can be implemented with Oracle Integration include employee onboarding, audited cash, account payable, travel approval etc.
 
 OIC provides both design time and runtime environment for creating, running and managing your processes. The design time environment has graphical UI called Composer, which provides tools to design your process, forms, data, decision models, etc. It also gives you an option to create your process using templates such as Quickstart apps and samples.
