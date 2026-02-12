@@ -16,7 +16,18 @@ SELECT DISTINCT '1' as KEY,
 '<html><body>' ||
 '<table border="1">' ||
 '<tr><th>Business Unit</th><th>Transaction Number</th><th>Transaction Class</th><th>Source</th>' ||
-'<th>Type</th><th>Date</th><th>Complete Flag</th><th>Amount</th><th>Currency</th></tr>' ||
+'<th>Type</th><th>Date</th><th>Complete Flag</th><th>Amount</th><th>Currency</th>
+<th>ContextValue</th>
+<th>PA_Dff_Interfaced</th>
+<th>Description</th>
+<th>TaxClassificationCode</th>
+<th>MIMIC_Invoice</th>
+<th>GSA_IndicatorFlag</th>
+<th>EDA_LocationCode</th>
+<th>VAT_Number</th>
+<th>Instructions</th>
+<th>EmailAddress</th>
+<th>EdicomInvoiceStatus</th></tr>' ||
 LISTAGG('<tr>'||
 '<td>'||BusinessUnit || '</td>' ||
 '<td>' ||TransactionNumber || '</td>' ||
