@@ -3,7 +3,6 @@
 --
 -- Source Code Control Hdr  :
 -- File name                : DM_10_ReceivingReceiptImport_RCV_HEADERS_INTERFACE
--- Author                   : Maalavica R
 -- Date                     : 16-OCT-2020
 --
 -- Description: This script is to extract AP Invoice Headers Data. 
@@ -17,7 +16,7 @@
 --  --------------------------
 -- Version   Date         Author                   Change Reference / Description
 -------     ---------    --------------            ------------------------------
---  1.0	   16-OCT-2020	Maalavica R			Initial                                    
+--  1.0	   16-OCT-2020				Initial                                    
 --
 -- *********************************************************************/
 SELECT DISTINCT
